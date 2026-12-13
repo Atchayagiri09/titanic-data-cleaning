@@ -30,16 +30,25 @@ Notes on decisions:
 5. **Overall survival rate** was about 38%.
 
 ## Visualizations
-Charts are in the `outputs/` folder:
-- `01_missing_before.png`: missing values in the raw data
-- `02_outliers_before_after.png`: boxplots before and after capping
-- `03_distributions.png`: numeric feature distributions
-- `04_correlation.png`: correlation matrix
-- `06_survival_insights.png`: survival by sex, class, and both combined
-- `07_age_vs_survival.png`: age distribution by survival
 
-![Survival insights](outputs/06_survival_insights.png)
-![Outliers before and after](outputs/02_outliers_before_after.png)
+Charts are saved in the root directory of this repository:
+
+- `01_missing_before.png`: Missing values in the raw data
+- `02_outliers_before_after.png`: Boxplots before and after capping
+- `03_distributions.png`: Numeric feature distributions
+- `04_correlation.png`: Correlation matrix
+- `05_top_sex.png`: Survival by sex
+- `06_survival_insights.png`: Survival by sex, class, and both combined
+- `07_age_vs_survival.png`: Age distribution by survival
+
+### Survival Insights
+
+![Survival insights](06_survival_insights.png)
+
+![Age vs survival](07_age_vs_survival.png)
+
+![Outliers before and after](02_outliers_before_after.png)
+
 
 ## How to Run
 ```
